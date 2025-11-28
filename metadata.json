@@ -1,0 +1,5 @@
+{
+  "name": "Odoo Delivery Orders",
+  "description": "An application to display a summary table of Odoo delivery orders and their contents in a nested, expandable format.",
+  "requestFramePermissions": []
+}

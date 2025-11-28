@@ -1,0 +1,43 @@
+{
+  "hash": "435da578",
+  "configHash": "8ef28609",
+  "lockfileHash": "fb6fbe46",
+  "browserHash": "a19587bb",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "8fd78df0",
+      "needsInterop": false
+    },
+    "@angular/common/locales/ru": {
+      "src": "../../../../../../node_modules/@angular/common/locales/ru.js",
+      "file": "@angular_common_locales_ru.js",
+      "fileHash": "30f3b060",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "87607c33",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "1c34d949",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-XG5JRDU4": {
+      "file": "chunk-XG5JRDU4.js"
+    },
+    "chunk-PSHDINCD": {
+      "file": "chunk-PSHDINCD.js"
+    },
+    "chunk-GOMI4DH3": {
+      "file": "chunk-GOMI4DH3.js"
+    }
+  }
+}
